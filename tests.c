@@ -36,7 +36,7 @@ static uint32_t row(uint32_t p, const char *t, const char *v, uint32_t a,
   (void)f;
   return ++rows;
 }
-static cube_development_host h;
+static cube_radio_host_v1 h;
 static cube_preference_ui_v1 ui;
 static cube_ui_v1 *view;
 static cube_host_v1 *setup(void) {
@@ -98,6 +98,7 @@ int main(void) {
   fail = 1;
   assert(!event(0, 3) && error && !strcmp(name, "手环"));
   fail = 0;
+  assert(!rename_name(7, NULL, 0)); // Core release before module deactivation.
   assert(!deactivate() && !*name && !activate(b) && !strcmp(name, "手环"));
   assert(!event(0, 3) && !*name && !record[1] && length == 2);
 }
