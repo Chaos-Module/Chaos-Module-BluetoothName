@@ -61,7 +61,7 @@ static int32_t deactivate(void) {
 }
 static const char *title(uint32_t p) { return p ? NULL : "设备蓝牙名称"; }
 static int32_t render(uint32_t p, const cube_ui_v1 *u) {
-  if (!host || p || cube_layout(u, host->owner, 2, 9))
+  if (!host || p || cube_layout(u, host->owner, 12, 9))
     return -22;
   uint8_t name[65];
   int n = api->local_name(host->owner, name, 64);

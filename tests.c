@@ -24,7 +24,7 @@ static int32_t save(uint32_t o, const uint8_t *in, uint32_t n) {
 }
 static void redraw(uint32_t o) { assert(o == 7); }
 static int32_t layout(uint32_t o, int32_t x, uint32_t y) {
-  assert(o == 7 && x >= -24 && x <= 24 && y <= 64);
+  assert(o == 7 && x == 12 && y == 9);
   return 0;
 }
 static uint32_t row(uint32_t p, const char *t, const char *v, uint32_t a,
